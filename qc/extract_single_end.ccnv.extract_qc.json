@@ -53,6 +53,7 @@
       "keep_supplementary": false,
       "allow_improper_pairs": false,
       "all_contigs": false,
+      "checksum": true,
       "loglevel": "WARNING"
     },
     "argv": [
@@ -66,6 +67,20 @@
     ],
     "loglevel": "WARNING",
     "started_at": "2026-12-02T00:00:00Z",
-    "duration_s": 1.484
+    "duration_s": 0.005,
+    "inputs": {
+      "alignment": {
+        "path": "extract/sample_data/single_end.bam",
+        "size_bytes": 1903,
+        "sha256": "8748236b9480318354a2b9a3225e34580f4d3372a3292cbcb6d3c8e05f2592fc"
+      }
+    },
+    "outputs": {
+      "sample_parquet": {
+        "path": "qc/extract_single_end.ccnv",
+        "size_bytes": 14430,
+        "sha256": "f6241d8652e6ae15392c6cab744bc888bffca56d62382fe7de92e87c5135aebb"
+      }
+    }
   }
 }

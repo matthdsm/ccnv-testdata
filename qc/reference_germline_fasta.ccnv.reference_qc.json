@@ -77,6 +77,7 @@
       "mappability": null,
       "gc": null,
       "min_mappability": 0.5,
+      "checksum": true,
       "loglevel": "WARNING"
     },
     "argv": [
@@ -95,6 +96,20 @@
     ],
     "loglevel": "WARNING",
     "started_at": "2026-12-02T00:00:00Z",
-    "duration_s": 1.573
+    "duration_s": 0.061,
+    "inputs": {
+      "fasta": {
+        "path": "extract/sample_data/synthetic_ref.fa",
+        "size_bytes": 68232,
+        "sha256": "75f274c1d8917de39aa32290fb18a63de8c5a0fb0839d96c18a32adf3bd66707"
+      }
+    },
+    "outputs": {
+      "reference_parquet": {
+        "path": "qc/reference_germline_fasta.ccnv",
+        "size_bytes": 6962,
+        "sha256": "91778f09d91c1c4163821c60f3c84b97b3f8a0d09afffa02f7e7050d2efa6d71"
+      }
+    }
   }
 }

@@ -152,6 +152,7 @@
       "max_batch_memory_mb": 256,
       "qc_report": true,
       "min_mappability": 0.5,
+      "checksum": true,
       "loglevel": "WARNING"
     },
     "argv": [
@@ -178,6 +179,35 @@
     ],
     "loglevel": "WARNING",
     "started_at": "2026-12-02T00:00:00Z",
-    "duration_s": 1.934
+    "duration_s": 0.435,
+    "inputs": {
+      "samplesheet": {
+        "path": "reference/synthetic_cohort/samplesheet_germline.json",
+        "size_bytes": 783,
+        "sha256": "bba593f73b2becf849ef3f515a5bb088738b720aebb08d32d60e41aee615507b"
+      },
+      "gc": {
+        "path": "tracks/synthetic_cohort_gc.bw",
+        "size_bytes": 7592,
+        "sha256": "4112f93e617bbd08d2f9b3edc7f90f888316c5e2ca83f4c176ff6cb8b9884049"
+      },
+      "mappability": {
+        "path": "tracks/synthetic_cohort_mappability.bw",
+        "size_bytes": 4926,
+        "sha256": "42d176838558a3f8172943f3c5bf2f123b06ca10c423af92585f6c8769efc4da"
+      },
+      "cohort": {
+        "count": 12,
+        "total_size_bytes": 413593,
+        "sha256": "bf4314ec63cb950c59f1f254e90c5c9d39e28e4356d1d4731809b1fd7a08fd14"
+      }
+    },
+    "outputs": {
+      "reference_parquet": {
+        "path": "qc/reference_germline_cohort.ccnv",
+        "size_bytes": 44233,
+        "sha256": "f9c59eb9fe49c1b955c8705a8502a59e1c4e8900fdfa503aef508cb03b2dd702"
+      }
+    }
   }
 }

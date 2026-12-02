@@ -60,6 +60,7 @@
     "parameters": {
       "prefix": "qc/ref_qc_germline_pass",
       "reference": "reference/synthetic_cohort/ref_qc_pass_autosomal.ccnv",
+      "checksum": true,
       "loglevel": "WARNING"
     },
     "argv": [
@@ -71,6 +72,14 @@
     ],
     "loglevel": "WARNING",
     "started_at": "2026-12-02T00:00:00Z",
-    "duration_s": 1.502
+    "duration_s": 0.005,
+    "inputs": {
+      "reference": {
+        "path": "reference/synthetic_cohort/ref_qc_pass_autosomal.ccnv",
+        "size_bytes": 21669,
+        "sha256": "4dd7223b452511f500b4c0ac8bc732f5341f58e7c91a6c5917f7e8c69af9011c"
+      }
+    },
+    "outputs": {}
   }
 }

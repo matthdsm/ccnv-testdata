@@ -134,6 +134,7 @@
     "parameters": {
       "prefix": "qc/ref_qc_germline_cohort",
       "reference": "reference/synthetic_cohort/germline_ref_5kb.ccnv",
+      "checksum": true,
       "loglevel": "WARNING"
     },
     "argv": [
@@ -145,6 +146,14 @@
     ],
     "loglevel": "WARNING",
     "started_at": "2026-12-02T00:00:00Z",
-    "duration_s": 1.504
+    "duration_s": 0.003,
+    "inputs": {
+      "reference": {
+        "path": "reference/synthetic_cohort/germline_ref_5kb.ccnv",
+        "size_bytes": 44230,
+        "sha256": "78139880a6ca88a0a364a184c35992a98cc312713e39e53d71ed37a31f112b58"
+      }
+    },
+    "outputs": {}
   }
 }

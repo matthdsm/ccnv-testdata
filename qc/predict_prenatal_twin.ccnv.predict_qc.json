@@ -123,6 +123,7 @@
       "mappability": null,
       "gc": null,
       "min_mappability": 0.5,
+      "checksum": true,
       "loglevel": "WARNING"
     },
     "argv": [
@@ -142,6 +143,35 @@
     ],
     "loglevel": "WARNING",
     "started_at": "2026-12-02T00:00:00Z",
-    "duration_s": 1.606
+    "duration_s": 0.145,
+    "inputs": {
+      "sample": {
+        "path": "predict/prenatal/synthetic/twin_fm.ccnv",
+        "size_bytes": 70141,
+        "sha256": "3f624f07b3dedf416ebff8138e5738a2be9990cd94e3740be7ff839ddea747cb"
+      },
+      "reference": {
+        "path": "predict/prenatal/synthetic/prenatal_ref_synthetic.ccnv",
+        "size_bytes": 83037,
+        "sha256": "038ca05298fcab03492d7396046969d4f4be8f82084c703e0fdcbe3b671cad3e"
+      }
+    },
+    "outputs": {
+      "bins_bed": {
+        "path": "qc/predict_prenatal_twin_bins.bed.gz",
+        "size_bytes": 4256,
+        "sha256": "0b5aa0d5325ac9b3abc16e48db1ccf380aa5ed063a8afdbd95cf537a5f4e136c"
+      },
+      "segments_bed": {
+        "path": "qc/predict_prenatal_twin_segments.bed.gz",
+        "size_bytes": 489,
+        "sha256": "cedf1ac9eb4481ad01fa26d9553a9ae09a2d952db3d5c803bf221bf96867e5ab"
+      },
+      "calls_bed": {
+        "path": "qc/predict_prenatal_twin_calls.bed.gz",
+        "size_bytes": 149,
+        "sha256": "a0c0fd2156fae339e3b48d10eae37981892d93aa6baec0ec0422808f22f334bf"
+      }
+    }
   }
 }

@@ -122,6 +122,7 @@
       "gc": null,
       "min_mappability": 0.5,
       "twins": false,
+      "checksum": true,
       "loglevel": "WARNING"
     },
     "argv": [
@@ -140,6 +141,35 @@
     ],
     "loglevel": "WARNING",
     "started_at": "2026-12-02T00:00:00Z",
-    "duration_s": 1.631
+    "duration_s": 0.183,
+    "inputs": {
+      "sample": {
+        "path": "predict/prenatal/synthetic/trisomy_chr2_xy.ccnv",
+        "size_bytes": 70881,
+        "sha256": "e8210fd7f894d78005575f7ce31bf9ecb9b34bb205fc836bd38f3edd2070d237"
+      },
+      "reference": {
+        "path": "predict/prenatal/synthetic/prenatal_ref_synthetic.ccnv",
+        "size_bytes": 83037,
+        "sha256": "038ca05298fcab03492d7396046969d4f4be8f82084c703e0fdcbe3b671cad3e"
+      }
+    },
+    "outputs": {
+      "bins_bed": {
+        "path": "qc/predict_prenatal_singleton_bins.bed.gz",
+        "size_bytes": 4323,
+        "sha256": "df15688fd104439c7fe4fa1a350fb00f8acae3394e1eb95c6771c3a7c3305aa0"
+      },
+      "segments_bed": {
+        "path": "qc/predict_prenatal_singleton_segments.bed.gz",
+        "size_bytes": 538,
+        "sha256": "7f421d7bed5d431b772a58001699381181fe624b9a605a2681d98a98c59b668e"
+      },
+      "calls_bed": {
+        "path": "qc/predict_prenatal_singleton_calls.bed.gz",
+        "size_bytes": 240,
+        "sha256": "61071507a5e351fd3b356ee028166fc087248c97386b2393718d6bf414b434f3"
+      }
+    }
   }
 }

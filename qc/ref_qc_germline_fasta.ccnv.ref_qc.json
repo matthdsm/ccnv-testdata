@@ -59,6 +59,7 @@
     "parameters": {
       "prefix": "qc/ref_qc_germline_fasta",
       "reference": "reference/synthetic_cohort/ref_qc_warn_flat.ccnv",
+      "checksum": true,
       "loglevel": "WARNING"
     },
     "argv": [
@@ -70,6 +71,14 @@
     ],
     "loglevel": "WARNING",
     "started_at": "2026-12-02T00:00:00Z",
-    "duration_s": 1.512
+    "duration_s": 0.003,
+    "inputs": {
+      "reference": {
+        "path": "reference/synthetic_cohort/ref_qc_warn_flat.ccnv",
+        "size_bytes": 6962,
+        "sha256": "91778f09d91c1c4163821c60f3c84b97b3f8a0d09afffa02f7e7050d2efa6d71"
+      }
+    },
+    "outputs": {}
   }
 }

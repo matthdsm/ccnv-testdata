@@ -147,6 +147,7 @@
     "parameters": {
       "prefix": "qc/ref_qc_prenatal_cohort",
       "reference": "predict/prenatal/synthetic/prenatal_ref_synthetic.ccnv",
+      "checksum": true,
       "loglevel": "WARNING"
     },
     "argv": [
@@ -158,6 +159,14 @@
     ],
     "loglevel": "WARNING",
     "started_at": "2026-12-02T00:00:00Z",
-    "duration_s": 1.557
+    "duration_s": 0.005,
+    "inputs": {
+      "reference": {
+        "path": "predict/prenatal/synthetic/prenatal_ref_synthetic.ccnv",
+        "size_bytes": 83037,
+        "sha256": "038ca05298fcab03492d7396046969d4f4be8f82084c703e0fdcbe3b671cad3e"
+      }
+    },
+    "outputs": {}
   }
 }

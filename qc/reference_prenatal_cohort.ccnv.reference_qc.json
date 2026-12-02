@@ -145,6 +145,7 @@
       "mappability": null,
       "gc": null,
       "min_mappability": 0.5,
+      "checksum": true,
       "loglevel": "WARNING"
     },
     "argv": [
@@ -169,6 +170,25 @@
     ],
     "loglevel": "WARNING",
     "started_at": "2026-12-02T00:00:00Z",
-    "duration_s": 2.672
+    "duration_s": 1.133,
+    "inputs": {
+      "samplesheet": {
+        "path": "reference/synthetic_cohort/samplesheet_prenatal.yaml",
+        "size_bytes": 1715,
+        "sha256": "b48cacedd25c50d6cd2350828cf58a581d4abd3d44871697d9c10992f4c4e391"
+      },
+      "cohort": {
+        "count": 12,
+        "total_size_bytes": 381608,
+        "sha256": "edc46b717d9a96bf4c4396d4e205dce16a33f28c455e5b9948aa6430fb35c9f7"
+      }
+    },
+    "outputs": {
+      "reference_parquet": {
+        "path": "qc/reference_prenatal_cohort.ccnv",
+        "size_bytes": 49119,
+        "sha256": "43ac2076de62b6ad70b3272d32b59407c8ac98d98a523630ee6afdff9384906e"
+      }
+    }
   }
 }
