@@ -1,0 +1,76 @@
+{
+  "schema_version": "2.0.0",
+  "overall_verdict": "PASS",
+  "worst_severity": 0,
+  "messages": [],
+  "parameters": {
+    "bin_size": 5000,
+    "mode": "germline",
+    "prenatal_bin_size": null,
+    "pca_components": 2,
+    "min_ref_bins": 150,
+    "flat": false,
+    "autosomal_contigs": [
+      "chr1",
+      "chr2",
+      "chr3",
+      "chr4",
+      "chr5",
+      "chr6",
+      "chr7",
+      "chr8"
+    ],
+    "sex_contigs": [],
+    "sex_signal_contig": null,
+    "sex_cutoff": null,
+    "sex_source": "none",
+    "gc_corrected": false,
+    "mappability_corrected": false,
+    "fragmentomics_corrected": false,
+    "min_mappability": 0.5
+  },
+  "cohort": {
+    "sample_count": 16,
+    "sample_sexes": null,
+    "sex_inference": null
+  },
+  "branches": {
+    "autosomal": {
+      "n_bins": 512,
+      "n_valid": 512,
+      "n_masked": 0,
+      "mask_pct": 0.0,
+      "mean_of_means": 1.032297,
+      "std_of_means": 0.049211,
+      "n_mean_outlier": 0,
+      "outlier_pct": 0.0,
+      "n_low_refs": 0,
+      "signal_contig_metrics": null,
+      "verdict": "PASS",
+      "message": ""
+    }
+  },
+  "reference_path": "reference/synthetic_cohort/ref_qc_pass_autosomal.ccnv",
+  "run": {
+    "tool": "ccnv",
+    "version": "1.2.0",
+    "core_version": "1.2.0",
+    "schema_version": "2.0.0",
+    "command": "ref-qc",
+    "parameters": {
+      "prefix": "qc/ref_qc_germline_pass",
+      "reference": "reference/synthetic_cohort/ref_qc_pass_autosomal.ccnv",
+      "loglevel": "WARNING"
+    },
+    "argv": [
+      "ccnv",
+      "ref-qc",
+      "reference/synthetic_cohort/ref_qc_pass_autosomal.ccnv",
+      "--prefix",
+      "qc/ref_qc_germline_pass"
+    ],
+    "loglevel": "WARNING",
+    "started_at": "2026-12-02T00:00:00Z",
+    "duration_s": 1.502
+  }
+}

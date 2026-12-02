@@ -1,0 +1,163 @@
+{
+  "schema_version": "2.0.0",
+  "overall_verdict": "FAIL",
+  "worst_severity": 2,
+  "messages": [
+    "[autosomal] n_refs<75 in 74 bins (49.33%)",
+    "[female_sex] n_refs<7 in 8 bins (53.33%)",
+    "[male_sex] usable chrY bins = 0.0% (<20%)"
+  ],
+  "parameters": {
+    "bin_size": 100000,
+    "mode": "prenatal",
+    "prenatal_bin_size": 100000,
+    "pca_components": 29,
+    "min_ref_bins": 150,
+    "flat": false,
+    "autosomal_contigs": [
+      "chr1",
+      "chr2",
+      "chr3",
+      "chr4",
+      "chr5",
+      "chr6"
+    ],
+    "sex_contigs": [
+      "chrX",
+      "chrY"
+    ],
+    "sex_signal_contig": "chrY",
+    "sex_cutoff": 0.000886,
+    "sex_source": "prenatal_model",
+    "gc_corrected": false,
+    "mappability_corrected": false,
+    "fragmentomics_corrected": true,
+    "min_mappability": 0.5
+  },
+  "cohort": {
+    "sample_count": 30,
+    "sample_sexes": [
+      "female",
+      "female",
+      "female",
+      "female",
+      "female",
+      "female",
+      "female",
+      "female",
+      "female",
+      "female",
+      "female",
+      "female",
+      "female",
+      "female",
+      "female",
+      "male",
+      "male",
+      "male",
+      "male",
+      "male",
+      "male",
+      "male",
+      "male",
+      "male",
+      "male",
+      "male",
+      "male",
+      "male",
+      "male",
+      "male"
+    ],
+    "sex_inference": {
+      "cutoff": 0.000886,
+      "fractions": [],
+      "passed": true,
+      "quarantined_indices": [],
+      "reason": "prenatal_model"
+    }
+  },
+  "branches": {
+    "autosomal": {
+      "n_bins": 150,
+      "n_valid": 150,
+      "n_masked": 0,
+      "mask_pct": 0.0,
+      "mean_of_means": 0.57625,
+      "std_of_means": 0.172512,
+      "n_mean_outlier": 5,
+      "outlier_pct": 3.333333,
+      "n_low_refs": 74,
+      "signal_contig_metrics": null,
+      "verdict": "WARN",
+      "message": "n_refs<75 in 74 bins (49.33%)"
+    },
+    "female_sex": {
+      "n_bins": 15,
+      "n_valid": 15,
+      "n_masked": 0,
+      "mask_pct": 0.0,
+      "mean_of_means": 0.518887,
+      "std_of_means": 0.300154,
+      "n_mean_outlier": 0,
+      "outlier_pct": 0.0,
+      "n_low_refs": 8,
+      "signal_contig_metrics": null,
+      "verdict": "WARN",
+      "message": "n_refs<7 in 8 bins (53.33%)"
+    },
+    "male_sex": {
+      "n_bins": 35,
+      "n_valid": 35,
+      "n_masked": 0,
+      "mask_pct": 0.0,
+      "mean_of_means": 0.41964,
+      "std_of_means": 0.212426,
+      "n_mean_outlier": 0,
+      "outlier_pct": 0.0,
+      "n_low_refs": 35,
+      "signal_contig_metrics": {
+        "signal_contig": "chrY",
+        "n_bins": 20,
+        "n_valid": 20,
+        "unmasked_pct": 100.0,
+        "mean_of_means": 0.24718,
+        "std_of_means": 0.088964,
+        "n_mean_outlier": 0,
+        "n_low_refs": 20,
+        "n_usable": 0,
+        "usable_pct": 0.0
+      },
+      "verdict": "FAIL",
+      "message": "usable chrY bins = 0.0% (<20%)"
+    }
+  },
+  "prenatal": {
+    "usable_autosomal_bins": 150,
+    "informative_ffy_bins": 20,
+    "yfrac_threshold": 0.000886,
+    "female_chrx_ratio_std": 0.00589
+  },
+  "reference_path": "predict/prenatal/synthetic/prenatal_ref_synthetic.ccnv",
+  "run": {
+    "tool": "ccnv",
+    "version": "1.2.0",
+    "core_version": "1.2.0",
+    "schema_version": "2.0.0",
+    "command": "ref-qc",
+    "parameters": {
+      "prefix": "qc/ref_qc_prenatal_cohort",
+      "reference": "predict/prenatal/synthetic/prenatal_ref_synthetic.ccnv",
+      "loglevel": "WARNING"
+    },
+    "argv": [
+      "ccnv",
+      "ref-qc",
+      "predict/prenatal/synthetic/prenatal_ref_synthetic.ccnv",
+      "--prefix",
+      "qc/ref_qc_prenatal_cohort"
+    ],
+    "loglevel": "WARNING",
+    "started_at": "2026-12-02T00:00:00Z",
+    "duration_s": 1.557
+  }
+}
