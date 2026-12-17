@@ -1,11 +1,11 @@
 {
-  "schema_version": "2.0.0",
-  "overall_verdict": "FAIL",
-  "worst_severity": 2,
+  "schema_version": "3.0.0",
+  "overall_verdict": "WARN",
+  "worst_severity": 1,
   "messages": [
-    "[autosomal] n_refs<20 in 40 bins (100.00%)",
-    "[female_sex] n_refs<4 in 6 bins (75.00%)",
-    "[male_sex] usable chrY bins = 0.0% (<20%)"
+    "[autosomal] n_refs<14 in 27 bins (96.43%)",
+    "[female_sex] n_refs<14 in 8 bins (44.44%)",
+    "[male_sex] n_refs<14 in 10 bins (47.62%)"
   ],
   "parameters": {
     "bin_size": 100000,
@@ -25,7 +25,7 @@
       "chrY"
     ],
     "sex_signal_contig": "chrY",
-    "sex_cutoff": 0.000764,
+    "sex_cutoff": 0.000241,
     "sex_source": "prenatal_model",
     "gc_corrected": false,
     "mappability_corrected": false,
@@ -49,83 +49,110 @@
       "male"
     ],
     "sex_inference": {
-      "cutoff": 0.000764,
+      "cutoff": 0.000241,
       "fractions": [],
       "passed": true,
       "quarantined_indices": [],
       "reason": "prenatal_model"
+    },
+    "screening": {
+      "action": "exclude",
+      "excluded_count": 0,
+      "flagged_count": 0,
+      "flagged_indices": [],
+      "flagged_metrics": {},
+      "flagged_reasons": {},
+      "input_sample_count": 12,
+      "reason_counts": {},
+      "retained_sample_count": 12,
+      "flagged_samples": []
     }
   },
   "branches": {
     "autosomal": {
-      "n_bins": 40,
-      "n_valid": 40,
+      "n_bins": 28,
+      "n_valid": 28,
       "n_masked": 0,
       "mask_pct": 0.0,
-      "mean_of_means": 0.544171,
-      "std_of_means": 0.130878,
-      "n_mean_outlier": 2,
-      "outlier_pct": 5.0,
-      "n_low_refs": 40,
+      "mean_of_means": 0.516215,
+      "std_of_means": 0.459142,
+      "n_mean_outlier": 1,
+      "outlier_pct": 3.571429,
+      "n_low_refs": 27,
       "signal_contig_metrics": null,
       "verdict": "WARN",
-      "message": "n_refs<20 in 40 bins (100.00%)"
+      "message": "n_refs<14 in 27 bins (96.43%)"
     },
     "female_sex": {
-      "n_bins": 8,
-      "n_valid": 8,
+      "n_bins": 18,
+      "n_valid": 18,
       "n_masked": 0,
       "mask_pct": 0.0,
-      "mean_of_means": 1.138575,
-      "std_of_means": 0.271584,
+      "mean_of_means": 0.631002,
+      "std_of_means": 0.509211,
       "n_mean_outlier": 0,
       "outlier_pct": 0.0,
-      "n_low_refs": 6,
+      "n_low_refs": 8,
       "signal_contig_metrics": null,
       "verdict": "WARN",
-      "message": "n_refs<4 in 6 bins (75.00%)"
+      "message": "n_refs<14 in 8 bins (44.44%)"
     },
     "male_sex": {
-      "n_bins": 13,
-      "n_valid": 13,
+      "n_bins": 21,
+      "n_valid": 21,
       "n_masked": 0,
       "mask_pct": 0.0,
-      "mean_of_means": 0.498794,
-      "std_of_means": 0.448963,
+      "mean_of_means": 0.623566,
+      "std_of_means": 0.503306,
       "n_mean_outlier": 0,
       "outlier_pct": 0.0,
-      "n_low_refs": 13,
+      "n_low_refs": 10,
       "signal_contig_metrics": {
         "signal_contig": "chrY",
-        "n_bins": 5,
-        "n_valid": 5,
+        "n_bins": 3,
+        "n_valid": 3,
         "unmasked_pct": 100.0,
-        "mean_of_means": 1.058162,
-        "std_of_means": 0.117065,
+        "mean_of_means": 0.578953,
+        "std_of_means": 0.463817,
         "n_mean_outlier": 0,
-        "n_low_refs": 5,
-        "n_usable": 0,
-        "usable_pct": 0.0
+        "n_low_refs": 2,
+        "n_usable": 1,
+        "usable_pct": 33.333333
       },
-      "verdict": "FAIL",
-      "message": "usable chrY bins = 0.0% (<20%)"
+      "verdict": "WARN",
+      "message": "n_refs<14 in 10 bins (47.62%)"
     }
   },
+  "branch_sys_var_log2": {
+    "autosomal": 0.0,
+    "female_sex": 0.0,
+    "male_sex": 0.0
+  },
+  "repeat_mask_summary": {
+    "autosomal": 0,
+    "female_sex": 0,
+    "male_sex": 0,
+    "total": 0
+  },
   "prenatal": {
-    "usable_autosomal_bins": 40,
-    "informative_ffy_bins": 5,
-    "yfrac_threshold": 0.000764,
-    "female_chrx_ratio_std": 0.008864
+    "usable_autosomal_bins": 28,
+    "informative_ffy_bins": 3,
+    "yfrac_threshold": 0.000241,
+    "female_chrx_ratio_std": 0.005,
+    "ff_size_std": 0.35,
+    "ffa_oof_r2": 0.0,
+    "alpha_dm_frag": 50000.0,
+    "alpha_dm_motif": 50000.0
   },
   "reference_path": "qc/reference_prenatal_cohort.ccnv",
   "run": {
     "tool": "ccnv",
-    "version": "1.2.0",
-    "core_version": "1.2.0",
-    "schema_version": "2.0.0",
+    "version": "2.0.0",
+    "core_version": "2.0.0",
+    "schema_version": "3.0.0",
     "command": "reference",
     "parameters": {
-      "samplesheet": "reference/synthetic_cohort/samplesheet_prenatal.yaml",
+      "samplesheet": "reference/synthetic_cohort/samplesheet_germline.json",
       "prefix": "qc/reference_prenatal_cohort",
       "mode": "prenatal",
       "bin_size": 100000,
@@ -142,6 +169,7 @@
       "pca_components": null,
       "max_batch_memory_mb": 256,
       "qc_report": true,
+      "cohort_qc_action": "exclude",
       "mappability": null,
       "gc": null,
       "min_mappability": 0.5,
@@ -152,7 +180,7 @@
       "ccnv",
       "reference",
       "-s",
-      "reference/synthetic_cohort/samplesheet_prenatal.yaml",
+      "reference/synthetic_cohort/samplesheet_germline.json",
       "--prefix",
       "qc/reference_prenatal_cohort",
       "--mode",
@@ -169,25 +197,25 @@
       "1"
     ],
     "loglevel": "WARNING",
-    "started_at": "2026-12-02T00:00:00Z",
-    "duration_s": 1.133,
+    "started_at": "2026-12-17T00:00:00Z",
+    "duration_s": 0.253,
     "inputs": {
       "samplesheet": {
-        "path": "reference/synthetic_cohort/samplesheet_prenatal.yaml",
-        "size_bytes": 1715,
-        "sha256": "b48cacedd25c50d6cd2350828cf58a581d4abd3d44871697d9c10992f4c4e391"
+        "path": "reference/synthetic_cohort/samplesheet_germline.json",
+        "size_bytes": 783,
+        "sha256": "bba593f73b2becf849ef3f515a5bb088738b720aebb08d32d60e41aee615507b"
       },
       "cohort": {
         "count": 12,
-        "total_size_bytes": 381608,
-        "sha256": "edc46b717d9a96bf4c4396d4e205dce16a33f28c455e5b9948aa6430fb35c9f7"
+        "total_size_bytes": 509541,
+        "sha256": "c8efef192ab9bc32f49297de7de7ef11b322b18126831bda077e7675fb14e4e6"
       }
     },
     "outputs": {
       "reference_parquet": {
         "path": "qc/reference_prenatal_cohort.ccnv",
-        "size_bytes": 49119,
-        "sha256": "43ac2076de62b6ad70b3272d32b59407c8ac98d98a523630ee6afdff9384906e"
+        "size_bytes": 62552,
+        "sha256": "4896a8b0179c7817aa81119f753e658456c159f680d2035ca4fbe8b123492105"
       }
     }
   }

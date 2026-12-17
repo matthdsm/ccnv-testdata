@@ -1,5 +1,5 @@
 {
-  "reference": "../../../reference/schema_2.0/NIPS.GRCh38-noalt.100kb.ccnv",
+  "reference": "../../../../reference/schema_2.0/NIPS.GRCh38-noalt.100kb.ccnv",
   "samples": {
     "sca_xo_01": {
       "file": "sca_xo_01.ccnv",

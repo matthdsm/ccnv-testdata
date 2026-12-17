@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "3.0.0",
   "overall_verdict": "WARN",
   "worst_severity": 1,
   "messages": [
@@ -49,12 +49,16 @@
       "message": "n_refs<6 in 12 bins (100.00%)"
     }
   },
+  "branch_sys_var_log2": {
+    "autosomal": 0.0
+  },
+  "repeat_mask_summary": null,
   "reference_path": "qc/reference_germline_fasta.ccnv",
   "run": {
     "tool": "ccnv",
-    "version": "1.2.0",
-    "core_version": "1.2.0",
-    "schema_version": "2.0.0",
+    "version": "2.0.0",
+    "core_version": "2.0.0",
+    "schema_version": "3.0.0",
     "command": "reference",
     "parameters": {
       "fasta": "extract/sample_data/synthetic_ref.fa",
@@ -74,6 +78,7 @@
       "min_cohort_size": 10,
       "min_sex_group_size": 5,
       "qc_report": true,
+      "cohort_qc_action": "exclude",
       "mappability": null,
       "gc": null,
       "min_mappability": 0.5,
@@ -95,8 +100,8 @@
       "1"
     ],
     "loglevel": "WARNING",
-    "started_at": "2026-12-02T00:00:00Z",
-    "duration_s": 0.061,
+    "started_at": "2026-12-17T00:00:00Z",
+    "duration_s": 0.066,
     "inputs": {
       "fasta": {
         "path": "extract/sample_data/synthetic_ref.fa",
@@ -107,8 +112,8 @@
     "outputs": {
       "reference_parquet": {
         "path": "qc/reference_germline_fasta.ccnv",
-        "size_bytes": 6962,
-        "sha256": "91778f09d91c1c4163821c60f3c84b97b3f8a0d09afffa02f7e7050d2efa6d71"
+        "size_bytes": 7298,
+        "sha256": "0d5657e1f12ee66ee660d970988763819e28fb1f1225ca1b0bc4c1873c217f86"
       }
     }
   }

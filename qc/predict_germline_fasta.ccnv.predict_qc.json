@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "3.0.0",
   "mode": "germline",
   "sample": "predict_germline_fasta",
   "sex": null,
@@ -22,12 +22,13 @@
     "masked_bins": 0,
     "mean_bin_count": 6.0,
     "median_bin_count": 6.0,
-    "lambda_gc": 1.514926
+    "lambda_gc": 1.513153
   },
   "cnv_summary": {
     "total_segments": 4,
     "gain_calls": 0,
     "loss_calls": 0,
+    "mosaic_calls": 0,
     "discordant_segments": 0
   },
   "fragmentomics": {
@@ -39,6 +40,7 @@
     "self_referenced_peak_ratio": 0.538462,
     "dinucleosome_fraction": 0.115385,
     "high_mw_fraction": 0.230769,
+    "ultra_hmw_fraction": 0.115385,
     "helical_10bp_amplitude": 0.001986,
     "motif_diversity_score": 0.825911,
     "warnings": [
@@ -48,9 +50,9 @@
   "prenatal": null,
   "run": {
     "tool": "ccnv",
-    "version": "1.2.0",
-    "core_version": "1.2.0",
-    "schema_version": "2.0.0",
+    "version": "2.0.0",
+    "core_version": "2.0.0",
+    "schema_version": "3.0.0",
     "command": "predict",
     "parameters": {
       "prefix": "qc/predict_germline_fasta",
@@ -62,11 +64,13 @@
       "reference": "reference/synthetic_cohort/ref_qc_warn_flat.ccnv",
       "sex": "autosomal",
       "penalty": 1.0,
-      "z_threshold": 3.0,
+      "z_threshold": 5.0,
       "ratio_threshold": null,
       "min_reference_bins": 3,
       "mask_repeats": 3,
       "max_blacklist_gap": 2000000,
+      "mosaic": true,
+      "min_mosaic_fraction": 0.15,
       "cytobands": null,
       "genes": null,
       "bins_vcf": false,
@@ -93,8 +97,8 @@
       "1"
     ],
     "loglevel": "WARNING",
-    "started_at": "2026-12-02T00:00:00Z",
-    "duration_s": 0.057,
+    "started_at": "2026-12-17T00:00:00Z",
+    "duration_s": 0.071,
     "inputs": {
       "sample": {
         "path": "extract/sample_data/paired_end.bam",
@@ -103,25 +107,25 @@
       },
       "reference": {
         "path": "reference/synthetic_cohort/ref_qc_warn_flat.ccnv",
-        "size_bytes": 6962,
-        "sha256": "91778f09d91c1c4163821c60f3c84b97b3f8a0d09afffa02f7e7050d2efa6d71"
+        "size_bytes": 7298,
+        "sha256": "0d5657e1f12ee66ee660d970988763819e28fb1f1225ca1b0bc4c1873c217f86"
       }
     },
     "outputs": {
       "bins_bed": {
         "path": "qc/predict_germline_fasta_bins.bed.gz",
-        "size_bytes": 446,
-        "sha256": "0b3e224a04e5d8984a689a71d784f39d848eda67dfa0923598ac9b5e1b6c814c"
+        "size_bytes": 443,
+        "sha256": "073ba75fe2765a8434e230362121fc37d986d9a6e14aeb7df24532928d2f217c"
       },
       "segments_bed": {
         "path": "qc/predict_germline_fasta_segments.bed.gz",
-        "size_bytes": 216,
-        "sha256": "418112c0195a1590d5151b4faab272d586a9f13c77327b844a73f5f95d8d29bd"
+        "size_bytes": 239,
+        "sha256": "f7a32d83a75dd5c28e7a9cffc4daf000c7f54f0a3398f73a81824f2b54dcd624"
       },
       "calls_bed": {
         "path": "qc/predict_germline_fasta_calls.bed.gz",
-        "size_bytes": 92,
-        "sha256": "2a0f6e5027a6defbaade0e6f43995a91c42311ee58b8edb717b0379bd5622c20"
+        "size_bytes": 121,
+        "sha256": "810ae61b31552b477f5b774e9354125a27a2ca0a1fb9d651d8fad8f06b824c4a"
       }
     }
   }

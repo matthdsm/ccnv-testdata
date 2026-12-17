@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "3.0.0",
   "sample": "extract_paired_end",
   "bin_size": 5000,
   "paired_end": true,
@@ -31,6 +31,7 @@
     "self_referenced_peak_ratio": 0.538462,
     "dinucleosome_fraction": 0.115385,
     "high_mw_fraction": 0.230769,
+    "ultra_hmw_fraction": 0.115385,
     "helical_10bp_amplitude": 0.001986,
     "motif_diversity_score": 0.825911,
     "warnings": [
@@ -39,9 +40,9 @@
   },
   "run": {
     "tool": "ccnv",
-    "version": "1.2.0",
-    "core_version": "1.2.0",
-    "schema_version": "2.0.0",
+    "version": "2.0.0",
+    "core_version": "2.0.0",
+    "schema_version": "3.0.0",
     "command": "extract",
     "parameters": {
       "prefix": "qc/extract_paired_end",
@@ -68,8 +69,8 @@
       "1"
     ],
     "loglevel": "WARNING",
-    "started_at": "2026-12-02T00:00:00Z",
-    "duration_s": 0.029,
+    "started_at": "2026-12-17T00:00:00Z",
+    "duration_s": 0.007,
     "inputs": {
       "alignment": {
         "path": "extract/sample_data/paired_end.bam",
@@ -80,8 +81,8 @@
     "outputs": {
       "sample_parquet": {
         "path": "qc/extract_paired_end.ccnv",
-        "size_bytes": 14821,
-        "sha256": "e4e32836be805b1e9020abea403374af960f1f4d0cc8223a70b1aba3602e67a7"
+        "size_bytes": 15544,
+        "sha256": "2990c02bcd55a5652dc6d31a48d16c11abc3c8eb1d8a3c70feb4e4b744f1f91c"
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "3.0.0",
   "overall_verdict": "PASS",
   "worst_severity": 0,
   "messages": [],
@@ -32,7 +32,18 @@
   "cohort": {
     "sample_count": 16,
     "sample_sexes": null,
-    "sex_inference": null
+    "sex_inference": null,
+    "screening": {
+      "action": "exclude",
+      "excluded_count": 0,
+      "flagged_count": 0,
+      "flagged_indices": [],
+      "flagged_metrics": {},
+      "flagged_reasons": {},
+      "input_sample_count": 16,
+      "reason_counts": {},
+      "retained_sample_count": 16
+    }
   },
   "branches": {
     "autosomal": {
@@ -40,22 +51,29 @@
       "n_valid": 512,
       "n_masked": 0,
       "mask_pct": 0.0,
-      "mean_of_means": 1.032297,
-      "std_of_means": 0.049211,
-      "n_mean_outlier": 0,
-      "outlier_pct": 0.0,
+      "mean_of_means": 0.766453,
+      "std_of_means": 0.145389,
+      "n_mean_outlier": 2,
+      "outlier_pct": 0.390625,
       "n_low_refs": 0,
       "signal_contig_metrics": null,
       "verdict": "PASS",
       "message": ""
     }
   },
+  "branch_sys_var_log2": {
+    "autosomal": 0.000104
+  },
+  "repeat_mask_summary": {
+    "autosomal": 0,
+    "total": 0
+  },
   "reference_path": "reference/synthetic_cohort/ref_qc_pass_autosomal.ccnv",
   "run": {
     "tool": "ccnv",
-    "version": "1.2.0",
-    "core_version": "1.2.0",
-    "schema_version": "2.0.0",
+    "version": "2.0.0",
+    "core_version": "2.0.0",
+    "schema_version": "3.0.0",
     "command": "ref-qc",
     "parameters": {
       "prefix": "qc/ref_qc_germline_pass",
@@ -71,13 +89,13 @@
       "qc/ref_qc_germline_pass"
     ],
     "loglevel": "WARNING",
-    "started_at": "2026-12-02T00:00:00Z",
-    "duration_s": 0.005,
+    "started_at": "2026-12-17T00:00:00Z",
+    "duration_s": 0.003,
     "inputs": {
       "reference": {
         "path": "reference/synthetic_cohort/ref_qc_pass_autosomal.ccnv",
-        "size_bytes": 21669,
-        "sha256": "4dd7223b452511f500b4c0ac8bc732f5341f58e7c91a6c5917f7e8c69af9011c"
+        "size_bytes": 23611,
+        "sha256": "7967d1914b29e8f33edc1bf3d6feb29710f6490a36e89f682b5d7306cae2780e"
       }
     },
     "outputs": {}

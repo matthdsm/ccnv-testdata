@@ -11,6 +11,15 @@
           "end": 1000000,
           "origin_call": null,
           "start": 600000
+        },
+        {
+          "call": "loss",
+          "contig": "chrX",
+          "discordance_reason": null,
+          "discordant": false,
+          "end": 3000000,
+          "origin_call": null,
+          "start": 0
         }
       ],
       "fetal_sex": "M",
@@ -33,7 +42,17 @@
       "twin_call": "FF"
     },
     "euploid_xy": {
-      "events": [],
+      "events": [
+        {
+          "call": "loss",
+          "contig": "chrX",
+          "discordance_reason": null,
+          "discordant": false,
+          "end": 3000000,
+          "origin_call": null,
+          "start": 0
+        }
+      ],
       "fetal_sex": "M",
       "file": "euploid_xy.ccnv",
       "gestation": "singleton",
@@ -61,7 +80,17 @@
       "twin_call": "FF"
     },
     "sca_xo": {
-      "events": [],
+      "events": [
+        {
+          "call": "loss",
+          "contig": "chrX",
+          "discordance_reason": "SCA_DISCORDANT",
+          "discordant": true,
+          "end": 3000000,
+          "origin_call": null,
+          "start": 0
+        }
+      ],
       "fetal_sex": "F",
       "file": "sca_xo.ccnv",
       "gestation": "singleton",
@@ -79,6 +108,15 @@
           "end": 2500000,
           "origin_call": "FETAL_CONSTITUTIONAL",
           "start": 0
+        },
+        {
+          "call": "loss",
+          "contig": "chrX",
+          "discordance_reason": null,
+          "discordant": false,
+          "end": 3000000,
+          "origin_call": null,
+          "start": 0
         }
       ],
       "fetal_sex": "M",
@@ -89,15 +127,50 @@
       "twin_call": "MM"
     },
     "twin_fm": {
-      "events": [],
+      "events": [
+        {
+          "call": "loss",
+          "contig": "chrX",
+          "discordance_reason": null,
+          "discordant": false,
+          "end": 3000000,
+          "origin_call": null,
+          "start": 0
+        }
+      ],
+      "events_no_twins": [
+        {
+          "call": "loss",
+          "contig": "chrX",
+          "discordance_reason": "SCA_DISCORDANT",
+          "discordant": true,
+          "end": 3000000,
+          "origin_call": null,
+          "start": 0
+        },
+        {
+          "call": "loss",
+          "contig": "chrY",
+          "discordance_reason": "SCA_DISCORDANT",
+          "discordant": true,
+          "end": 5000000,
+          "origin_call": null,
+          "start": 0
+        }
+      ],
       "fetal_sex": "M",
       "file": "twin_fm.ccnv",
       "gestation": "twin",
+      "gestation_no_twins": "singleton",
       "planted_female_ff": 0.15,
       "planted_ff": 0.22,
       "planted_male_ff": 0.07,
       "sca_call": "XY",
-      "twin_call": "FM"
+      "sca_call_no_twins": "DISCORDANT_MIXED",
+      "twin_call": "FM",
+      "warnings_no_twins": [
+        "suspected_twin_discordance"
+      ]
     }
   }
 }
