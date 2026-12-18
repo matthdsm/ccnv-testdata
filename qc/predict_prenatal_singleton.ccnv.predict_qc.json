@@ -77,12 +77,12 @@
         "M"
       ],
       "is_twin": false,
-      "twin_probability": 0.000111,
-      "confidence": 0.980009,
+      "twin_probability": 0.0001,
+      "confidence": 0.992418,
       "posteriors": {
         "FF": 0.0001,
-        "FM": 0.019891,
-        "MM": 0.980009
+        "FM": 0.007482,
+        "MM": 0.992418
       },
       "male_ff": 0.159372,
       "female_ff": 0.0
