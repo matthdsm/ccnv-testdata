@@ -22,7 +22,7 @@
     "masked_bins": 0,
     "mean_bin_count": 6.0,
     "median_bin_count": 6.0,
-    "lambda_gc": 1.513153
+    "lambda_gc": 1.333057
   },
   "cnv_summary": {
     "total_segments": 4,
@@ -97,8 +97,8 @@
       "1"
     ],
     "loglevel": "WARNING",
-    "started_at": "2026-12-17T00:00:00Z",
-    "duration_s": 0.071,
+    "started_at": "2026-12-18T00:00:00Z",
+    "duration_s": 0.071955,
     "inputs": {
       "sample": {
         "path": "extract/sample_data/paired_end.bam",
@@ -115,12 +115,12 @@
       "bins_bed": {
         "path": "qc/predict_germline_fasta_bins.bed.gz",
         "size_bytes": 443,
-        "sha256": "073ba75fe2765a8434e230362121fc37d986d9a6e14aeb7df24532928d2f217c"
+        "sha256": "46ea86a9d3408d422e74731a445d201beec0b8cf1db0eed98a9e35faf1e8155e"
       },
       "segments_bed": {
         "path": "qc/predict_germline_fasta_segments.bed.gz",
-        "size_bytes": 239,
-        "sha256": "f7a32d83a75dd5c28e7a9cffc4daf000c7f54f0a3398f73a81824f2b54dcd624"
+        "size_bytes": 240,
+        "sha256": "74433dd985a1e932be162beabf04382cf50e8bcdb154182b3ba75e207db7c58b"
       },
       "calls_bed": {
         "path": "qc/predict_germline_fasta_calls.bed.gz",

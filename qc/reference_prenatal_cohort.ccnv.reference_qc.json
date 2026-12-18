@@ -5,7 +5,7 @@
   "messages": [
     "[autosomal] n_refs<14 in 27 bins (96.43%)",
     "[female_sex] n_refs<14 in 8 bins (44.44%)",
-    "[male_sex] n_refs<14 in 10 bins (47.62%)"
+    "[prenatal] both indirect fetal-fraction calibration slopes (ffa_cal_slope, ff_size_cal_slope) are zero"
   ],
   "parameters": {
     "bin_size": 100000,
@@ -96,42 +96,15 @@
       "signal_contig_metrics": null,
       "verdict": "WARN",
       "message": "n_refs<14 in 8 bins (44.44%)"
-    },
-    "male_sex": {
-      "n_bins": 21,
-      "n_valid": 21,
-      "n_masked": 0,
-      "mask_pct": 0.0,
-      "mean_of_means": 0.623566,
-      "std_of_means": 0.503306,
-      "n_mean_outlier": 0,
-      "outlier_pct": 0.0,
-      "n_low_refs": 10,
-      "signal_contig_metrics": {
-        "signal_contig": "chrY",
-        "n_bins": 3,
-        "n_valid": 3,
-        "unmasked_pct": 100.0,
-        "mean_of_means": 0.578953,
-        "std_of_means": 0.463817,
-        "n_mean_outlier": 0,
-        "n_low_refs": 2,
-        "n_usable": 1,
-        "usable_pct": 33.333333
-      },
-      "verdict": "WARN",
-      "message": "n_refs<14 in 10 bins (47.62%)"
     }
   },
   "branch_sys_var_log2": {
     "autosomal": 0.0,
-    "female_sex": 0.0,
-    "male_sex": 0.0
+    "female_sex": 0.0
   },
   "repeat_mask_summary": {
     "autosomal": 0,
     "female_sex": 0,
-    "male_sex": 0,
     "total": 0
   },
   "prenatal": {
@@ -141,6 +114,12 @@
     "female_chrx_ratio_std": 0.005,
     "ff_size_std": 0.35,
     "ffa_oof_r2": 0.0,
+    "ffa_cal_intercept": 0.85,
+    "ffa_cal_slope": 0.0,
+    "ffa_cal_sigma": 0.25,
+    "ff_size_cal_intercept": 0.5,
+    "ff_size_cal_slope": 0.0,
+    "ff_size_cal_sigma": 0.005,
     "alpha_dm_frag": 50000.0,
     "alpha_dm_motif": 50000.0
   },
@@ -197,8 +176,8 @@
       "1"
     ],
     "loglevel": "WARNING",
-    "started_at": "2026-12-17T00:00:00Z",
-    "duration_s": 0.253,
+    "started_at": "2026-12-18T00:00:00Z",
+    "duration_s": 0.290336,
     "inputs": {
       "samplesheet": {
         "path": "reference/synthetic_cohort/samplesheet_germline.json",
@@ -214,8 +193,8 @@
     "outputs": {
       "reference_parquet": {
         "path": "qc/reference_prenatal_cohort.ccnv",
-        "size_bytes": 62552,
-        "sha256": "4896a8b0179c7817aa81119f753e658456c159f680d2035ca4fbe8b123492105"
+        "size_bytes": 59324,
+        "sha256": "d1d0baea27479067162a4a29b32774720634b4311a51119e17f6c9f6541de163"
       }
     }
   }

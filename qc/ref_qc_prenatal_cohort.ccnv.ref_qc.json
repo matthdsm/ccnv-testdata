@@ -1,11 +1,9 @@
 {
   "schema_version": "3.0.0",
-  "overall_verdict": "FAIL",
-  "worst_severity": 2,
+  "overall_verdict": "WARN",
+  "worst_severity": 1,
   "messages": [
-    "[autosomal] n_refs<150 in 74 bins (7.05%)",
-    "[female_sex] n_refs<150 in 30 bins (100.00%)",
-    "[male_sex] mean(per-bin mean dist) = 34.03 (heavy tail)"
+    "[autosomal] n_refs<150 in 71 bins (6.76%)"
   ],
   "parameters": {
     "bin_size": 100000,
@@ -27,7 +25,7 @@
       "chrY"
     ],
     "sex_signal_contig": "chrY",
-    "sex_cutoff": 0.000451,
+    "sex_cutoff": 0.000461,
     "sex_source": "prenatal_model",
     "gc_corrected": false,
     "mappability_corrected": false,
@@ -69,7 +67,7 @@
       "male"
     ],
     "sex_inference": {
-      "cutoff": 0.000451,
+      "cutoff": 0.000461,
       "fractions": [],
       "passed": true,
       "quarantined_indices": [],
@@ -93,73 +91,52 @@
       "n_valid": 1050,
       "n_masked": 0,
       "mask_pct": 0.0,
-      "mean_of_means": 0.756028,
-      "std_of_means": 0.176193,
-      "n_mean_outlier": 22,
-      "outlier_pct": 2.095238,
-      "n_low_refs": 74,
+      "mean_of_means": 0.772886,
+      "std_of_means": 0.160176,
+      "n_mean_outlier": 18,
+      "outlier_pct": 1.714286,
+      "n_low_refs": 71,
       "signal_contig_metrics": null,
       "verdict": "WARN",
-      "message": "n_refs<150 in 74 bins (7.05%)"
+      "message": "n_refs<150 in 71 bins (6.76%)"
     },
     "female_sex": {
       "n_bins": 30,
       "n_valid": 30,
       "n_masked": 0,
       "mask_pct": 0.0,
-      "mean_of_means": 2.990131,
-      "std_of_means": 0.859685,
+      "mean_of_means": 3.413698,
+      "std_of_means": 0.772426,
       "n_mean_outlier": 0,
       "outlier_pct": 0.0,
-      "n_low_refs": 30,
+      "n_low_refs": 0,
       "signal_contig_metrics": null,
-      "verdict": "WARN",
-      "message": "n_refs<150 in 30 bins (100.00%)"
-    },
-    "male_sex": {
-      "n_bins": 80,
-      "n_valid": 80,
-      "n_masked": 0,
-      "mask_pct": 0.0,
-      "mean_of_means": 34.032496,
-      "std_of_means": 23.986753,
-      "n_mean_outlier": 0,
-      "outlier_pct": 0.0,
-      "n_low_refs": 15,
-      "signal_contig_metrics": {
-        "signal_contig": "chrY",
-        "n_bins": 50,
-        "n_valid": 50,
-        "unmasked_pct": 100.0,
-        "mean_of_means": 52.543568,
-        "std_of_means": 2.541717,
-        "n_mean_outlier": 0,
-        "n_low_refs": 0,
-        "n_usable": 50,
-        "usable_pct": 100.0
-      },
-      "verdict": "FAIL",
-      "message": "mean(per-bin mean dist) = 34.03 (heavy tail)"
+      "verdict": "PASS",
+      "message": ""
     }
   },
   "branch_sys_var_log2": {
-    "autosomal": 0.0,
-    "female_sex": 0.000433,
-    "male_sex": 0.076154
+    "autosomal": 4e-06,
+    "female_sex": 0.000236
   },
   "repeat_mask_summary": {
     "autosomal": 0,
     "female_sex": 0,
-    "male_sex": 0,
     "total": 0
   },
   "prenatal": {
     "usable_autosomal_bins": 1050,
     "informative_ffy_bins": 50,
-    "yfrac_threshold": 0.000451,
+    "yfrac_threshold": 0.000461,
     "female_chrx_ratio_std": 0.005,
     "ff_size_std": 0.015,
-    "ffa_oof_r2": 0.928072,
+    "ffa_oof_r2": 0.777118,
+    "ffa_cal_intercept": 0.050635,
+    "ffa_cal_slope": 0.583659,
+    "ffa_cal_sigma": 0.00931,
+    "ff_size_cal_intercept": 0.002172,
+    "ff_size_cal_slope": 0.979983,
+    "ff_size_cal_sigma": 0.015121,
     "alpha_dm_frag": 50000.0,
     "alpha_dm_motif": 50000.0
   },
@@ -184,13 +161,13 @@
       "qc/ref_qc_prenatal_cohort"
     ],
     "loglevel": "WARNING",
-    "started_at": "2026-12-17T00:00:00Z",
-    "duration_s": 0.008,
+    "started_at": "2026-12-18T00:00:00Z",
+    "duration_s": 0.04054,
     "inputs": {
       "reference": {
         "path": "predict/prenatal/synthetic/prenatal_ref_synthetic.ccnv",
-        "size_bytes": 221626,
-        "sha256": "9c9d430a01bf0166f1e7136f19cc5d02cf0c28c31212675d63028f7f83ded5ad"
+        "size_bytes": 217251,
+        "sha256": "902a08a13f621490f33de32f70c681fd90b2f893dffe06281d5efda581878e07"
       }
     },
     "outputs": {}

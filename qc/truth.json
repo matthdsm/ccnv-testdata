@@ -159,7 +159,7 @@
     "checksum_enabled": true,
     "mode": "prenatal",
     "flat": false,
-    "overall_verdict": "FAIL",
+    "overall_verdict": "WARN",
     "has_prenatal_summary": true,
     "sample_count": 30
   },

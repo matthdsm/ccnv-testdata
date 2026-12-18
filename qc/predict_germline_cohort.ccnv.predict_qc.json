@@ -22,7 +22,7 @@
     "masked_bins": 10,
     "mean_bin_count": 271.296739,
     "median_bin_count": 296.0,
-    "lambda_gc": 1.14719
+    "lambda_gc": 1.150387
   },
   "cnv_summary": {
     "total_segments": 11,
@@ -95,8 +95,8 @@
       "1"
     ],
     "loglevel": "WARNING",
-    "started_at": "2026-12-17T00:00:00Z",
-    "duration_s": 0.245,
+    "started_at": "2026-12-18T00:00:00Z",
+    "duration_s": 0.211316,
     "inputs": {
       "sample": {
         "path": "predict/germline/synthetic/cnv_events_female.ccnv",
@@ -112,18 +112,18 @@
     "outputs": {
       "bins_bed": {
         "path": "qc/predict_germline_cohort_bins.bed.gz",
-        "size_bytes": 21309,
-        "sha256": "3326799b90b0d28b8d73a00bae56052820cbbbc2129f531f8ddc474a54ab1c5d"
+        "size_bytes": 21363,
+        "sha256": "6f13e740edad4ac1737f077af0ff06bcfc6c180eda016df619e9d5c7ae895f7c"
       },
       "segments_bed": {
         "path": "qc/predict_germline_cohort_segments.bed.gz",
-        "size_bytes": 417,
-        "sha256": "f9500baa83ba647a809455575e4208900d6b788e8a6a2b48f7b5f94bfe57800d"
+        "size_bytes": 416,
+        "sha256": "2666d4ca0ef9fc8ad20d055edeacc82b40684253a8b290df0ef748b6d4234843"
       },
       "calls_bed": {
         "path": "qc/predict_germline_cohort_calls.bed.gz",
         "size_bytes": 203,
-        "sha256": "0729998b6be215cc657bdef4f31007e117d4a9909c971046e7fcaab15ede5e25"
+        "sha256": "a85f722bfc282d92821f1bc23acd9ee5094b247813c37345b6eceeab2c307315"
       }
     }
   }

@@ -22,10 +22,10 @@
     "masked_bins": 0,
     "mean_bin_count": 2299.055752,
     "median_bin_count": 2389.5,
-    "lambda_gc": 1.22732
+    "lambda_gc": 1.28205
   },
   "cnv_summary": {
-    "total_segments": 10,
+    "total_segments": 9,
     "gain_calls": 1,
     "loss_calls": 1,
     "mosaic_calls": 0,
@@ -52,23 +52,23 @@
     "male_ff": null,
     "female_ff": null,
     "twin_confidence": null,
-    "active_ff": 0.157393,
-    "effective_ff": 0.353638,
-    "active_ff_se": 0.004354,
+    "active_ff": 0.159372,
+    "effective_ff": 0.353702,
+    "active_ff_se": 0.004347,
     "active_ff_source": "FUSED",
-    "ffy": 0.158996,
-    "ffx": 0.156086,
-    "ffa": 0.140361,
-    "ff_size": 0.159609,
+    "ffy": 0.158906,
+    "ffx": 0.157806,
+    "ffa": 0.140105,
+    "ff_size": 0.175371,
     "chrx_ratio": 0.920633,
     "chry_score": 0.003756,
-    "yfrac_threshold": 0.000451,
+    "yfrac_threshold": 0.000461,
     "sca": {
       "call": "XY",
       "is_aneuploid": false,
       "confidence": 1.0,
-      "chrx_zscore": -16.10747,
-      "ff_delta": -0.00291
+      "chrx_zscore": -16.020179,
+      "ff_delta": -0.0011
     },
     "twin": {
       "call": "MM",
@@ -77,14 +77,14 @@
         "M"
       ],
       "is_twin": false,
-      "twin_probability": 0.0001,
-      "confidence": 0.998999,
+      "twin_probability": 0.000111,
+      "confidence": 0.980009,
       "posteriors": {
         "FF": 0.0001,
-        "FM": 0.000901,
-        "MM": 0.998999
+        "FM": 0.019891,
+        "MM": 0.980009
       },
-      "male_ff": 0.157393,
+      "male_ff": 0.159372,
       "female_ff": 0.0
     },
     "low_ff_warning": false,
@@ -92,8 +92,8 @@
     "origin_summary": {
       "FETAL_CONSTITUTIONAL": 1
     },
-    "lod_ff_35mb": 0.007704,
-    "lod_ff_3mb": 0.027607
+    "lod_ff_35mb": 0.010712,
+    "lod_ff_3mb": 0.02912
   },
   "run": {
     "tool": "ccnv",
@@ -144,8 +144,8 @@
       "1"
     ],
     "loglevel": "WARNING",
-    "started_at": "2026-12-17T00:00:00Z",
-    "duration_s": 0.232,
+    "started_at": "2026-12-18T00:00:00Z",
+    "duration_s": 0.22348,
     "inputs": {
       "sample": {
         "path": "predict/prenatal/synthetic/trisomy_chr2_xy.ccnv",
@@ -154,25 +154,25 @@
       },
       "reference": {
         "path": "predict/prenatal/synthetic/prenatal_ref_synthetic.ccnv",
-        "size_bytes": 221626,
-        "sha256": "9c9d430a01bf0166f1e7136f19cc5d02cf0c28c31212675d63028f7f83ded5ad"
+        "size_bytes": 217251,
+        "sha256": "902a08a13f621490f33de32f70c681fd90b2f893dffe06281d5efda581878e07"
       }
     },
     "outputs": {
       "bins_bed": {
         "path": "qc/predict_prenatal_singleton_bins.bed.gz",
-        "size_bytes": 29008,
-        "sha256": "298153f6dc19c2542ee503966293c13ca5822ad21b0ac953f5481fa6819f3d38"
+        "size_bytes": 28969,
+        "sha256": "e9efb8fc83789d3dd624381dd58930aa4e1b0b24f1c2c17962d5cba2962d1df2"
       },
       "segments_bed": {
         "path": "qc/predict_prenatal_singleton_segments.bed.gz",
-        "size_bytes": 660,
-        "sha256": "892a37fbe13b2f7b23335f64ddf96bf786a1d9db8a136be4de67902fabb36023"
+        "size_bytes": 602,
+        "sha256": "1964d4ef80ca746ff4ed0e6f93de9622edaf6cf32691af828a9949d06b52de97"
       },
       "calls_bed": {
         "path": "qc/predict_prenatal_singleton_calls.bed.gz",
-        "size_bytes": 322,
-        "sha256": "63b1bcab9de92b599e273d1ec4bd170a310a45e6898f0f588b98124e4cf557fd"
+        "size_bytes": 317,
+        "sha256": "99824695a8d9197e2844a7a2b229bbec3a8ae8034f9fac2d9e6895f9f8b378c4"
       }
     }
   }

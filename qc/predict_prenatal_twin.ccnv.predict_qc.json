@@ -22,7 +22,7 @@
     "masked_bins": 0,
     "mean_bin_count": 2296.884956,
     "median_bin_count": 2385.5,
-    "lambda_gc": 1.176663
+    "lambda_gc": 1.087659
   },
   "cnv_summary": {
     "total_segments": 9,
@@ -53,25 +53,25 @@
       "M"
     ],
     "male_ff": 0.068619,
-    "female_ff": 0.129764,
+    "female_ff": 0.156418,
     "twin_confidence": 0.999,
-    "active_ff": 0.198383,
-    "effective_ff": 0.420245,
-    "active_ff_se": 0.021635,
+    "active_ff": 0.225037,
+    "effective_ff": 0.456002,
+    "active_ff_se": 0.014821,
     "active_ff_source": "FUSED",
     "ffy": 0.068619,
-    "ffx": 0.06579,
-    "ffa": 0.174825,
-    "ff_size": 0.218262,
+    "ffx": 0.066017,
+    "ffa": 0.172983,
+    "ff_size": 0.23667,
     "chrx_ratio": 0.967224,
     "chry_score": 0.001679,
-    "yfrac_threshold": 0.000451,
+    "yfrac_threshold": 0.000461,
     "sca": {
       "call": "XY",
       "is_aneuploid": false,
-      "confidence": 0.999702,
-      "chrx_zscore": -6.789277,
-      "ff_delta": -0.002829
+      "confidence": 0.999723,
+      "chrx_zscore": -6.701986,
+      "ff_delta": -0.002601
     },
     "twin": {
       "call": "FM",
@@ -88,13 +88,13 @@
         "MM": 0.0
       },
       "male_ff": 0.068619,
-      "female_ff": 0.129764
+      "female_ff": 0.156418
     },
     "low_ff_warning": false,
     "warnings": [],
     "origin_summary": {},
-    "lod_ff_35mb": 0.024289,
-    "lod_ff_3mb": 0.087465
+    "lod_ff_35mb": 0.036921,
+    "lod_ff_3mb": 0.101592
   },
   "run": {
     "tool": "ccnv",
@@ -146,8 +146,8 @@
       "1"
     ],
     "loglevel": "WARNING",
-    "started_at": "2026-12-17T00:00:00Z",
-    "duration_s": 0.18,
+    "started_at": "2026-12-18T00:00:00Z",
+    "duration_s": 0.176118,
     "inputs": {
       "sample": {
         "path": "predict/prenatal/synthetic/twin_fm.ccnv",
@@ -156,25 +156,25 @@
       },
       "reference": {
         "path": "predict/prenatal/synthetic/prenatal_ref_synthetic.ccnv",
-        "size_bytes": 221626,
-        "sha256": "9c9d430a01bf0166f1e7136f19cc5d02cf0c28c31212675d63028f7f83ded5ad"
+        "size_bytes": 217251,
+        "sha256": "902a08a13f621490f33de32f70c681fd90b2f893dffe06281d5efda581878e07"
       }
     },
     "outputs": {
       "bins_bed": {
         "path": "qc/predict_prenatal_twin_bins.bed.gz",
-        "size_bytes": 29009,
-        "sha256": "98675cc8a5d214143b7834cadc5af8d9267c97a8c39ba54d64b3724c252964a1"
+        "size_bytes": 28962,
+        "sha256": "39b5bafe8523daf4b37f7b4737e12cc56fbd845149d87485212c0fd1210ad03b"
       },
       "segments_bed": {
         "path": "qc/predict_prenatal_twin_segments.bed.gz",
-        "size_bytes": 568,
-        "sha256": "52eef100eb5a0d7e3eae5150714a4e9e469f59570f96d89e3be4d287f8572647"
+        "size_bytes": 535,
+        "sha256": "3cea1dbdf4d2e0c8f89adeba10dc38d0db0e48069969d42bf1b409b1b05eb8d6"
       },
       "calls_bed": {
         "path": "qc/predict_prenatal_twin_calls.bed.gz",
-        "size_bytes": 242,
-        "sha256": "96da07db5c6c4e56ce866ee47c1fbb7e44e49d7e4380efd33ca5e0d771eb58d3"
+        "size_bytes": 239,
+        "sha256": "6e9b758deef2e3649971f0c950c7c488aba3a2bfa36c44f3804a1843b8b5e80d"
       }
     }
   }
